@@ -1,0 +1,13 @@
+How Does This Robot Hand Keep Spinning Without Ripping Its Wires Out?
+https://www.youtube.com/shorts/wxFuCUoFPws
+Published: 2026-12-04T17:01:37+00:00
+
+How does a robot hand keep spinning without ripping its wires out? A normal cable winds up across the wrist. A slip ring transfers power through sliding electrical contacts.
+
+Illustrative custom rotating wrist using detailed robot-hand geometry; not a claim that the stock hand has unlimited wrist rotation.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Music: Voltaic by Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+#robotics #engineering #robots

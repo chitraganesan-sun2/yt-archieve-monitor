@@ -1,1 +1,3 @@
 {"time": "2026-12-04T05:30:43+00:00", "event": "info", "video_id": "", "subject": "Monitoring started: Luke Does Robotics", "notified": {}}
+{"time": "2026-12-04T21:58:37+00:00", "event": "new_video", "video_id": "wxFuCUoFPws", "subject": "New video: How Does This Robot Hand Keep Spinning Without Ripping Its Wires Out?", "notified": {}}
+{"time": "2026-12-04T21:58:37+00:00", "event": "metadata_only", "video_id": "wxFuCUoFPws", "subject": "Metadata saved (no download authorization): How Does This Robot Hand Keep Spinning Without Ripping Its Wires Out?", "notified": {}}
