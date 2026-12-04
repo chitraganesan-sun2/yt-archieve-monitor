@@ -66,7 +66,10 @@ jobs:
           if [ $(( (now - last) / 86400 )) -ge 45 ]; then
             mkdir -p state && date -u +%FT%TZ > state/heartbeat.txt
           fi
-          git add -A state archive logs/events.jsonl 2>/dev/null || true
+          # Add each path separately: one missing path would make a combined `git add` add nothing.
+          for p in state archive logs/events.jsonl; do
+            if [ -e "$p" ]; then git add -A -- "$p"; fi
+          done
           if git diff --cached --quiet; then echo "No state changes"; exit 0; fi
           git commit -q -m "monitor: update archive state [skip ci]"
           for i in 1 2 3 4 5; do
