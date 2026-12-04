@@ -1,0 +1,76 @@
+name: YouTube channel monitor
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"      # every 15 minutes (UTC); GitHub may delay runs a few minutes under load
+  workflow_dispatch: {}          # "Run workflow" button for manual checks
+
+permissions:
+  contents: write                # to commit the state database back to the repo
+
+concurrency:
+  group: yt-monitor              # never two runs at once -> no duplicate processing
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HAS_RCLONE: ${{ secrets.RCLONE_CONFIG != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Set up cloud storage (rclone) if configured
+        if: env.HAS_RCLONE == 'true'
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          mkdir -p ~/.config/rclone
+          printf '%s' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+          sudo apt-get install -y -qq ffmpeg >/dev/null || true
+
+      - name: Check channel for new videos
+        env:
+          NTFY_URL: ${{ secrets.NTFY_URL }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+          RCLONE_REMOTE: ${{ secrets.RCLONE_REMOTE }}
+          AUTH_MANIFEST_URL: ${{ secrets.AUTH_MANIFEST_URL }}
+        run: python -m yt_archiver run
+
+      - name: Save state, metadata and event log
+        if: always()
+        run: |
+          git config user.name  "yt-archive-monitor"
+          git config user.email "yt-archive-monitor@users.noreply.github.com"
+          # GitHub pauses scheduled workflows after 60 days without repository activity.
+          last=$(git log -1 --format=%ct); now=$(date +%s)
+          if [ $(( (now - last) / 86400 )) -ge 45 ]; then
+            mkdir -p state && date -u +%FT%TZ > state/heartbeat.txt
+          fi
+          git add -A state archive logs/events.jsonl 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No state changes"; exit 0; fi
+          git commit -q -m "monitor: update archive state [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Could not push state after 5 attempts"; exit 1

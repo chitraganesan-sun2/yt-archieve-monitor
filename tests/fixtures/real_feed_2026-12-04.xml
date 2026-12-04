@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC6fV8liRSA8cYi6DcJK4d8A"/>
+ <id>yt:channel:6fV8liRSA8cYi6DcJK4d8A</id>
+ <yt:channelId>6fV8liRSA8cYi6DcJK4d8A</yt:channelId>
+ <title>Luke does robotics</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC6fV8liRSA8cYi6DcJK4d8A"/>
+ <author>
+  <name>Luke does robotics</name>
+  <uri>https://www.youtube.com/channel/UC6fV8liRSA8cYi6DcJK4d8A</uri>
+ </author>
+ <published>2022-06-13T01:54:42+00:00</published>
+ <entry>
+  <id>yt:video:2WOi7GH980g</id>
+  <yt:videoId>2WOi7GH980g</yt:videoId>
+  <yt:channelId>UC6fV8liRSA8cYi6DcJK4d8A</yt:channelId>
+  <title>Why This Robot Can Fire Without Reversing Its Motor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2WOi7GH980g"/>
+  <author>
+   <name>Luke does robotics</name>
+   <uri>https://www.youtube.com/channel/UC6fV8liRSA8cYi6DcJK4d8A</uri>
+  </author>
+  <published>2026-12-03T21:00:20+00:00</published>
+  <updated>2026-12-03T21:00:25+00:00</updated>
+  <media:group>
+   <media:title>Why This Robot Can Fire Without Reversing Its Motor</media:title>
+   <media:content url="https://www.youtube.com/v/2WOi7GH980g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2WOi7GH980g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>This robot fires and reloads while its motor keeps turning the same way. A slip gear pulls the arm down, then its missing teeth release the rubber-band-powered shot.
+
+#VEXRobotics #Robotics #Engineering #Mechanisms</media:description>
+   <media:community>
+    <media:starRating count="79" average="5.00" min="1" max="5"/>
+    <media:statistics views="2240"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:d3z9JOmKHk8</id>
+  <yt:videoId>d3z9JOmKHk8</yt:videoId>
+  <yt:channelId>UC6fV8liRSA8cYi6DcJK4d8A</yt:channelId>
+  <title>Why Did This Robot Get Harder to Push?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/d3z9JOmKHk8"/>
+  <author>
+   <name>Luke does robotics</name>
+   <uri>https://www.youtube.com/channel/UC6fV8liRSA8cYi6DcJK4d8A</uri>
+  </author>
+  <published>2026-12-03T00:00:09+00:00</published>
+  <updated>2026-12-03T00:00:14+00:00</updated>
+  <media:group>
+   <media:title>Why Did This Robot Get Harder to Push?</media:title>
+   <media:content url="https://www.youtube.com/v/d3z9JOmKHk8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/d3z9JOmKHk8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Turn the wheels into an X, and this swerve robot becomes harder to push.</media:description>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dRFonS8U46o</id>
+  <yt:videoId>dRFonS8U46o</yt:videoId>
+  <yt:channelId>UC6fV8liRSA8cYi6DcJK4d8A</yt:channelId>
+  <title>Someone Built This in ONE DAY?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=dRFonS8U46o"/>
+  <author>
+   <name>Luke does robotics</name>
+   <uri>https://www.youtube.com/channel/UC6fV8liRSA8cYi6DcJK4d8A</uri>
+  </author>
+  <published>2026-12-02T01:14:45+00:00</published>
+  <updated>2026-12-02T07:38:18+00:00</updated>
+  <media:group>
+   <media:title>Someone Built This in ONE DAY?</media:title>
+   <media:content url="https://www.youtube.com/v/dRFonS8U46o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dRFonS8U46o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Reviewing the VEX robots you submitted in Discord—from double reverse four-bars and ratchet claws to a robot built in ONE DAY.</media:description>
+  </media:group>
+ </entry>
+</feed>

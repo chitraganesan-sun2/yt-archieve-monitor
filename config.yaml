@@ -1,0 +1,50 @@
+# YouTube archive monitor - configuration
+# Secrets (notification tokens, rclone config) are NOT stored here: they come from
+# environment variables / GitHub Actions secrets. See README.md.
+
+channel:
+  name: "Luke Does Robotics"
+  url: "https://www.youtube.com/@lukedoesrobotics/videos"
+  # Optional. If empty, the channel ID (UC...) is resolved from the URL on first run and cached.
+  channel_id: "UC6fV8liRSA8cYi6DcJK4d8A"   # verified from the live channel page on 2026-12-04
+
+archive:
+  root_folder: "YouTube Archive"
+  # Time zone used to choose the YYYY/Month folder from the publication time.
+  timezone: "Asia/Kolkata"
+  # "local" keeps the archive in ./archive (metadata only is fine in the GitHub repo).
+  # "rclone" uploads to cloud storage (Google Drive, Dropbox, S3, OneDrive, ...) - required
+  # once you archive actual video files from GitHub Actions.
+  storage: local
+  local_root: "archive"
+  rclone_remote: ""          # e.g. "gdrive:"  (or set the RCLONE_REMOTE secret)
+
+monitor:
+  # On the very first run: "baseline" records the videos already on the channel without
+  # alerting; "process_all" treats every video in the feed as new.
+  first_run: baseline
+  max_attempts: 8            # per video, across runs (8 x 15 min = 2 h of retries)
+  http_retries: 3            # per request, within one run (exponential backoff)
+  http_timeout: 30
+  feed_failure_alert_after: 3
+  recheck_authorization_days: 14
+
+authorization:
+  # Video files are downloaded ONLY from creator-authorized sources. Never from YouTube.
+  #
+  # Option A - the creator publishes a JSON manifest (their website, a public Drive/Dropbox
+  # file, GitHub, ...):  {"videos": {"VIDEO_ID": {"url": "https://...", "sha256": "...",
+  #                                                "license": "...", "filename": "..."}}}
+  manifest_url: ""
+  #
+  # Option B - you record each permission you receive (e.g. the creator emails you a
+  # download link for the original file):
+  grants: {}
+  #  dQw4w9WgXcQ:
+  #    url: "https://example.com/originals/my-video.mp4"
+  #    sha256: ""                     # optional integrity check
+  #    license: "Permission granted by email, 2026-12-04"
+  #    note: ""
+  #
+  # Optional: only allow downloads from these hosts.
+  allowed_hosts: []
