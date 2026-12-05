@@ -1,0 +1,18 @@
+Why Doesn’t the Cube Fall Off This Robot?
+https://www.youtube.com/shorts/28bilT2qUx4
+Published: 2026-12-05T00:00:17+00:00
+
+This arm carries a cube right over the robot without tipping it out. Fix the fork directly to the arm and the cube falls out. A chain between equal-sized sprockets keeps the fork level without a second motor at the wrist.
+
+Original 3D teaching assembly using VEX structure, REV sprockets and WCP chain. The rigid-fork comparison uses a simulated falling payload; this is an explanation, not footage of a team robot.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Mechanism reference: https://kb.vex.com/hc/en-us/articles/4409556822548-Building-VEX-IQ-Robot-Arms
+CAD: VEX-CAD, REV Robotics and West Coast Products.
+Environment: Poly Haven (CC0).
+"Voltaic" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
+
+#Robotics #Engineering #Mechanisms

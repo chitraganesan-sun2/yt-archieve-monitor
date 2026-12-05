@@ -1,0 +1,21 @@
+{
+  "video_id": "28bilT2qUx4",
+  "title": "Why Doesn’t the Cube Fall Off This Robot?",
+  "description": "This arm carries a cube right over the robot without tipping it out. Fix the fork directly to the arm and the cube falls out. A chain between equal-sized sprockets keeps the fork level without a second motor at the wrist.\n\nOriginal 3D teaching assembly using VEX structure, REV sprockets and WCP chain. The rigid-fork comparison uses a simulated falling payload; this is an explanation, not footage of a team robot.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\nMechanism reference: https://kb.vex.com/hc/en-us/articles/4409556822548-Building-VEX-IQ-Robot-Arms\nCAD: VEX-CAD, REV Robotics and West Coast Products.\nEnvironment: Poly Haven (CC0).\n\"Voltaic\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\n\n#Robotics #Engineering #Mechanisms",
+  "published": "2026-12-05T00:00:17+00:00",
+  "updated": "2026-12-05T00:43:41+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/28bilT2qUx4",
+  "thumbnail_url": "https://i3.ytimg.com/vi/28bilT2qUx4/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-05T03:17:54+00:00",
+  "archived_at": "2026-12-05T03:17:54+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}
