@@ -1,0 +1,21 @@
+{
+  "video_id": "XHDlRX1yXE0",
+  "title": "How Does This Robot Grab a Moving Target?",
+  "description": "The belt never stops. The robot locates the part, tracks how far the belt moves, then matches its motion to pick it up with a vacuum cup.\n\nA 3D mechanism animation showing the drive motor, encoder and suction-cup cutaway. The internal details illustrate how these components work; they are not manufacturer drawings of a specific installation.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\n#robotics #engineering #automation #howitworks",
+  "published": "2026-12-06T17:49:00+00:00",
+  "updated": "2026-12-06T17:50:52+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/XHDlRX1yXE0",
+  "thumbnail_url": "https://i1.ytimg.com/vi/XHDlRX1yXE0/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-06T18:13:49+00:00",
+  "archived_at": "2026-12-06T18:13:49+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

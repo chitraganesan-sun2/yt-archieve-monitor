@@ -1,0 +1,11 @@
+How Does This Robot Grab a Moving Target?
+https://www.youtube.com/shorts/XHDlRX1yXE0
+Published: 2026-12-06T17:49:00+00:00
+
+The belt never stops. The robot locates the part, tracks how far the belt moves, then matches its motion to pick it up with a vacuum cup.
+
+A 3D mechanism animation showing the drive motor, encoder and suction-cup cutaway. The internal details illustrate how these components work; they are not manufacturer drawings of a specific installation.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#robotics #engineering #automation #howitworks
