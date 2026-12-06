@@ -1,0 +1,21 @@
+{
+  "video_id": "F48GoOMJvUA",
+  "title": "Why Won’t This Lift Start From the Bottom?",
+  "description": "This lift works—until you lower it all the way. A small push gets it moving again. Here’s why the starting angle matters, and what you give up when you add a lower travel stop.\n\nOriginal 3D teaching assembly using sourced robotics CAD. The horizontal cable drive is an idealized, torque-limited illustration; actual drive sizing must also account for friction and moving-part weight.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\nCAD: VEX-CAD/VEX-CAD-Solidworks. Environment: Poly Haven (CC0).\n“Voltaic” Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\n\n#Robotics #Engineering #VEXRobotics",
+  "published": "2026-12-05T21:00:15+00:00",
+  "updated": "2026-12-05T21:41:00+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/F48GoOMJvUA",
+  "thumbnail_url": "https://i3.ytimg.com/vi/F48GoOMJvUA/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-06T01:54:13+00:00",
+  "archived_at": "2026-12-06T01:54:13+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

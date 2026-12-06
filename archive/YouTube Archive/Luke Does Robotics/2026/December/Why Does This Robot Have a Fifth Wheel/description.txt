@@ -1,0 +1,10 @@
+Why Does This Robot Have a Fifth Wheel?
+https://www.youtube.com/shorts/9vjjEkOqxCU
+Published: 2026-12-05T22:30:14+00:00
+
+The sideways fifth wheel powers the strafe. The small rollers on the four outer omni wheels let the robot move across the floor without turning. This is an H-drive.
+
+Original 3D mechanism animation using VEX CAD.
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#Robotics #VEXRobotics #Engineering #HDrive

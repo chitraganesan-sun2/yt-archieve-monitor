@@ -1,0 +1,16 @@
+Why Won’t This Lift Start From the Bottom?
+https://www.youtube.com/shorts/F48GoOMJvUA
+Published: 2026-12-05T21:00:15+00:00
+
+This lift works—until you lower it all the way. A small push gets it moving again. Here’s why the starting angle matters, and what you give up when you add a lower travel stop.
+
+Original 3D teaching assembly using sourced robotics CAD. The horizontal cable drive is an idealized, torque-limited illustration; actual drive sizing must also account for friction and moving-part weight.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+CAD: VEX-CAD/VEX-CAD-Solidworks. Environment: Poly Haven (CC0).
+“Voltaic” Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
+
+#Robotics #Engineering #VEXRobotics
