@@ -1,0 +1,12 @@
+How Do You Switch Off a Permanent Magnet?
+https://www.youtube.com/shorts/O-J0uXs8cdM
+Published: 2026-12-07T18:00:39+00:00
+
+How do you switch off a permanent magnet? Turning one magnet changes the magnetic circuit, so this robot can hold a steel plate and then release it without a continuous holding current.
+
+Illustrative cutaway and field paths, not measured field data or manufacturer internal CAD. Exterior reference: Magswitch AR30 Classic. Mechanism reference: https://patents.google.com/patent/AU2002325077A1/en
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Music: Voltaic by Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+#robotics #engineering #magnets #howitworks
