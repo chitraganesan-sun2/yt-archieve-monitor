@@ -1,0 +1,19 @@
+Why Does a Jet Engine Open Like This?
+https://www.youtube.com/shorts/dkJQ4ypB0kE
+Published: 2026-12-06T23:00:38+00:00
+
+The moving flaps change the exhaust opening. Some nozzles can also steer the exhaust—here’s a look inside.
+
+A generic 3D illustration of a variable-area nozzle, followed by an illustrative thrust-vectoring arrangement. The added joint and actuator are not manufacturer CAD. Not every variable-area nozzle can steer its exhaust.
+
+Engine model by blenderbirb, CC BY 4.0, adapted for this animation:
+https://sketchfab.com/3d-models/turbine-turbofan-engine-jet-engine-74c6aceed86b4a41aaad3b93afc3e262
+https://creativecommons.org/licenses/by/4.0/
+
+Explanation references:
+https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/vectored-thrust/
+https://www.nasa.gov/special-projects-laboratory-turbojet-enhancements/
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#engineering #jetengine #3danimation
