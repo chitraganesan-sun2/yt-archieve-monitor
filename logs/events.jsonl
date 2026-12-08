@@ -19,3 +19,5 @@
 {"time": "2026-12-08T07:11:18+00:00", "event": "new_video", "video_id": "z9OrXaIz7kk", "subject": "New video: How Does This FRC Robot Let Go Without Falling?", "notified": {}}
 {"time": "2026-12-08T07:11:18+00:00", "event": "metadata_only", "video_id": "YxSWrnMasxo", "subject": "Metadata saved (no download authorization): How Does This Small Actuator Push So Hard?", "notified": {}}
 {"time": "2026-12-08T07:11:18+00:00", "event": "metadata_only", "video_id": "z9OrXaIz7kk", "subject": "Metadata saved (no download authorization): How Does This FRC Robot Let Go Without Falling?", "notified": {}}
+{"time": "2026-12-08T19:28:55+00:00", "event": "new_video", "video_id": "b1yvUAwLD_c", "subject": "New video: How the World’s Number One Team Plays VEX", "notified": {}}
+{"time": "2026-12-08T19:28:55+00:00", "event": "metadata_only", "video_id": "b1yvUAwLD_c", "subject": "Metadata saved (no download authorization): How the World’s Number One Team Plays VEX", "notified": {}}
