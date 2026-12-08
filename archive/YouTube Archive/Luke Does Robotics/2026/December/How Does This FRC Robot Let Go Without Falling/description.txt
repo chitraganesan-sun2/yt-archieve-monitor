@@ -1,0 +1,23 @@
+How Does This FRC Robot Let Go Without Falling?
+https://www.youtube.com/shorts/z9OrXaIz7kk
+Published: 2026-12-08T04:28:50+00:00
+
+Watch the new hook catch the next bar before the old claw opens. This animation uses Robonauts 118's released 2022 CAD to explain the high-to-traversal handoff in FRC Rapid React.
+
+Robot CAD and build information: Robonauts 118
+https://www.chiefdelphi.com/t/robonauts-118-2022-cad-code-and-build-blog-release/420872
+Team reveal: https://www.youtube.com/watch?v=qQX1eJFwlHA
+Mechanism demonstration: FUN Robotics Network / Behind the Bumpers
+https://www.youtube.com/watch?v=cxhs6sPw3Ys
+
+Workshop lighting/materials: Poly Haven (CC0).
+
+Music: "Voltaic" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Source: https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056
+Excerpt edited and mixed under narration.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#FRC #Robotics #Engineering

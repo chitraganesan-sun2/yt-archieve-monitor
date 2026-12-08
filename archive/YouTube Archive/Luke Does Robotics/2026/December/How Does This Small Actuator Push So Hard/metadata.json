@@ -1,0 +1,21 @@
+{
+  "video_id": "YxSWrnMasxo",
+  "title": "How Does This Small Actuator Push So Hard?",
+  "description": "How does this little actuator press a bearing into its housing? Inside a planetary roller screw, threaded rollers share the load and turn rotation into straight-line motion.\n\nIllustrative mechanism animation, not a tested force or performance demonstration. Adapted concept CAD: punkfab/robot-actuators (MIT) https://github.com/punkfab/robot-actuators/tree/main/rollerscrew\nMechanism reference: https://rollvis.com/rv-planetary-roller-screws/\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\nMusic: Voltaic by Kevin MacLeod (incompetech.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\n#robotics #engineering #actuator #howitworks",
+  "published": "2026-12-08T00:00:17+00:00",
+  "updated": "2026-12-08T03:33:49+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/YxSWrnMasxo",
+  "thumbnail_url": "https://i2.ytimg.com/vi/YxSWrnMasxo/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-08T07:11:18+00:00",
+  "archived_at": "2026-12-08T07:11:18+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

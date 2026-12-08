@@ -15,3 +15,7 @@
 {"time": "2026-12-07T07:59:30+00:00", "event": "metadata_only", "video_id": "WL_ZVIfM3vM", "subject": "Metadata saved (no download authorization): This Part Doesn’t Fit. Now What?", "notified": {}}
 {"time": "2026-12-07T21:25:50+00:00", "event": "new_video", "video_id": "O-J0uXs8cdM", "subject": "New video: How Do You Switch Off a Permanent Magnet?", "notified": {}}
 {"time": "2026-12-07T21:25:50+00:00", "event": "metadata_only", "video_id": "O-J0uXs8cdM", "subject": "Metadata saved (no download authorization): How Do You Switch Off a Permanent Magnet?", "notified": {}}
+{"time": "2026-12-08T07:11:18+00:00", "event": "new_video", "video_id": "YxSWrnMasxo", "subject": "New video: How Does This Small Actuator Push So Hard?", "notified": {}}
+{"time": "2026-12-08T07:11:18+00:00", "event": "new_video", "video_id": "z9OrXaIz7kk", "subject": "New video: How Does This FRC Robot Let Go Without Falling?", "notified": {}}
+{"time": "2026-12-08T07:11:18+00:00", "event": "metadata_only", "video_id": "YxSWrnMasxo", "subject": "Metadata saved (no download authorization): How Does This Small Actuator Push So Hard?", "notified": {}}
+{"time": "2026-12-08T07:11:18+00:00", "event": "metadata_only", "video_id": "z9OrXaIz7kk", "subject": "Metadata saved (no download authorization): How Does This FRC Robot Let Go Without Falling?", "notified": {}}
