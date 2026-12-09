@@ -1,0 +1,21 @@
+{
+  "video_id": "K7P_eXzEmaM",
+  "title": "Why Does This VEX Robot Spit Out Only the Blue Rings?",
+  "description": "An optical sensor spots the wrong-colored ring. The chain brings it to a pneumatic reject gate, which pushes it clear before the next red ring arrives.\n\nIllustrative robot animation built with VEX component CAD. Mechanism reference: 3134R Ranger Pits & Parts:\nhttps://www.youtube.com/watch?v=IpdB7selcqg\n\nVEX CAD libraries:\nhttps://github.com/VEX-CAD/VEX-CAD-Solidworks\nhttps://github.com/VEX-CAD/VEX-CAD-Inventor\nWorkshop materials: Poly Haven (CC0).\n\nMusic: \"Voltaic\" by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/\nSource: https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056\nExcerpt edited and mixed under narration.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\n#VEXRobotics #Robotics #Engineering",
+  "published": "2026-12-08T22:00:29+00:00",
+  "updated": "2026-12-08T23:30:34+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/K7P_eXzEmaM",
+  "thumbnail_url": "https://i4.ytimg.com/vi/K7P_eXzEmaM/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-09T04:14:11+00:00",
+  "archived_at": "2026-12-09T04:14:11+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

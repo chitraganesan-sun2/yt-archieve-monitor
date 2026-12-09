@@ -1,0 +1,23 @@
+Why Does This VEX Robot Spit Out Only the Blue Rings?
+https://www.youtube.com/shorts/K7P_eXzEmaM
+Published: 2026-12-08T22:00:29+00:00
+
+An optical sensor spots the wrong-colored ring. The chain brings it to a pneumatic reject gate, which pushes it clear before the next red ring arrives.
+
+Illustrative robot animation built with VEX component CAD. Mechanism reference: 3134R Ranger Pits & Parts:
+https://www.youtube.com/watch?v=IpdB7selcqg
+
+VEX CAD libraries:
+https://github.com/VEX-CAD/VEX-CAD-Solidworks
+https://github.com/VEX-CAD/VEX-CAD-Inventor
+Workshop materials: Poly Haven (CC0).
+
+Music: "Voltaic" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Source: https://aux.incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600056
+Excerpt edited and mixed under narration.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#VEXRobotics #Robotics #Engineering
