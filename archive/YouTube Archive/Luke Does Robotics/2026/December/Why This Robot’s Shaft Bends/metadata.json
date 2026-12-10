@@ -1,0 +1,21 @@
+{
+  "video_id": "H9IWReVMjnc",
+  "title": "Why This Robot’s Shaft Bends",
+  "description": "JLCMC: Quality Automation Parts, Fairly Priced.Find Your Solution Here: https://jlcmc.com/?from=luke\n\nSponsored by JLCMC. Why does an off-center load make a robot's output fixture sag? First, the load hangs beyond one bearing support. Then a second bearing closer to the gripper helps resist the tilt and reduces the unsupported overhang. The shaft can still rotate. Two supports reduce deflection; they do not make a shaft infinitely rigid.\n\nFeatured gripper: JLCMC EPG02-6-60-1 General Purpose Parallel Two-Jaw Gripper.\nhttps://jlcmc.com/product/s/V01/EPG02/General-Purpose-Parallel-Two-Jaw-Gripper?from=EPG02&productModelNumber=EPG02-6-60-1\n\nIllustrative animation with exaggerated shaft deflection, not a measured capacity test of the JLCMC gripper or UR5e. The support fixture is our example, not the gripper's internal mechanism. Bearing selection, spacing, retention and allowable loads depend on the actual application.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\nMusic: Inspired by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ . Edited and mixed.\nRobot geometry: Google DeepMind MuJoCo Menagerie UR5e. Environment HDRI: Poly Haven, CC0.\n\n#Robotics #Engineering #JLCMC #Automation #RobotGripper",
+  "published": "2026-12-10T02:44:15+00:00",
+  "updated": "2026-12-10T03:39:21+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/H9IWReVMjnc",
+  "thumbnail_url": "https://i1.ytimg.com/vi/H9IWReVMjnc/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-10T07:11:53+00:00",
+  "archived_at": "2026-12-10T07:11:53+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

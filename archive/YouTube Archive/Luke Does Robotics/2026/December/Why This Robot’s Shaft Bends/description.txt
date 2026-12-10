@@ -1,0 +1,19 @@
+Why This Robot’s Shaft Bends
+https://www.youtube.com/shorts/H9IWReVMjnc
+Published: 2026-12-10T02:44:15+00:00
+
+JLCMC: Quality Automation Parts, Fairly Priced.Find Your Solution Here: https://jlcmc.com/?from=luke
+
+Sponsored by JLCMC. Why does an off-center load make a robot's output fixture sag? First, the load hangs beyond one bearing support. Then a second bearing closer to the gripper helps resist the tilt and reduces the unsupported overhang. The shaft can still rotate. Two supports reduce deflection; they do not make a shaft infinitely rigid.
+
+Featured gripper: JLCMC EPG02-6-60-1 General Purpose Parallel Two-Jaw Gripper.
+https://jlcmc.com/product/s/V01/EPG02/General-Purpose-Parallel-Two-Jaw-Gripper?from=EPG02&productModelNumber=EPG02-6-60-1
+
+Illustrative animation with exaggerated shaft deflection, not a measured capacity test of the JLCMC gripper or UR5e. The support fixture is our example, not the gripper's internal mechanism. Bearing selection, spacing, retention and allowable loads depend on the actual application.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Music: Inspired by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ . Edited and mixed.
+Robot geometry: Google DeepMind MuJoCo Menagerie UR5e. Environment HDRI: Poly Haven, CC0.
+
+#Robotics #Engineering #JLCMC #Automation #RobotGripper

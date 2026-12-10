@@ -1,0 +1,17 @@
+Why Does Pushing Down Lift This Goal?
+https://www.youtube.com/shorts/gN3HZyn_hkU
+Published: 2026-12-10T00:00:15+00:00
+
+Why does pushing down lift the back of this goal?
+
+Team 2654E's mobile-goal clamp uses two pneumatic cylinders and a pivoting channel. The close-up follows the joint, the pressing point and the support underneath, then shows the goal being carried and released.
+
+Animated from the team's released High Stakes Worlds CAD. The joint locations are taken from the model; motion timing, contact path and held angle are illustrative, not measurements from the real robot. Selected near-side parts are cut away in the close-up so the mechanism is visible.
+
+2654E's original robot reveal: https://www.youtube.com/watch?v=BqaCzKxjlN4
+
+Music: Inspired by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ — edited and mixed.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#VEXRobotics #Robotics #Engineering

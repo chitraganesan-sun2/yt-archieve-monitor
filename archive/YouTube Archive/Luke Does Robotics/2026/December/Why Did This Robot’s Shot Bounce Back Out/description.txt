@@ -1,0 +1,19 @@
+Why Did This Robot’s Shot Bounce Back Out?
+https://www.youtube.com/shorts/ijEugXvXNNw
+Published: 2026-12-09T18:00:33+00:00
+
+Why did this shot bounce back out?
+
+Backspin, no spin and forward spin meet the same spot on the rim with the same incoming velocity. The close-up shows how friction at that contact changes the ball's motion, then connects that effect to Robonauts 118's powered top roller.
+
+This is an illustrative contact simulation using the 2022 Rapid React field geometry, not a reconstruction of a measured Robonauts shot. Ball/contact properties are illustrative; the best spin depends on the approach and where the ball hits. The robot close-up is a shooter cutaway, with unrelated components hidden for visibility.
+
+Robonauts' original CAD, code and explanation of their top-roller change:
+https://www.chiefdelphi.com/t/robonauts-118-2022-cad-code-and-build-blog-release/420872
+
+Field asset source: AdvantageScope assets, BSD 3-Clause.
+Music: Inspired by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ — edited and mixed.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#FRC #Robotics #Engineering

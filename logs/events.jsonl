@@ -25,3 +25,9 @@
 {"time": "2026-12-09T04:14:11+00:00", "event": "new_video", "video_id": "k0VyqPLVIVE", "subject": "New video: How Does This VEX Robot Score That High?", "notified": {}}
 {"time": "2026-12-09T04:14:11+00:00", "event": "metadata_only", "video_id": "K7P_eXzEmaM", "subject": "Metadata saved (no download authorization): Why Does This VEX Robot Spit Out Only the Blue Rings?", "notified": {}}
 {"time": "2026-12-09T04:14:11+00:00", "event": "metadata_only", "video_id": "k0VyqPLVIVE", "subject": "Metadata saved (no download authorization): How Does This VEX Robot Score That High?", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "new_video", "video_id": "ijEugXvXNNw", "subject": "New video: Why Did This Robot’s Shot Bounce Back Out?", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "new_video", "video_id": "gN3HZyn_hkU", "subject": "New video: Why Does Pushing Down Lift This Goal?", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "new_video", "video_id": "H9IWReVMjnc", "subject": "New video: Why This Robot’s Shaft Bends", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "ijEugXvXNNw", "subject": "Metadata saved (no download authorization): Why Did This Robot’s Shot Bounce Back Out?", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "gN3HZyn_hkU", "subject": "Metadata saved (no download authorization): Why Does Pushing Down Lift This Goal?", "notified": {}}
+{"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "H9IWReVMjnc", "subject": "Metadata saved (no download authorization): Why This Robot’s Shaft Bends", "notified": {}}

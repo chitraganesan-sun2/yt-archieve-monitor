@@ -1,0 +1,21 @@
+{
+  "video_id": "ijEugXvXNNw",
+  "title": "Why Did This Robot’s Shot Bounce Back Out?",
+  "description": "Why did this shot bounce back out?\n\nBackspin, no spin and forward spin meet the same spot on the rim with the same incoming velocity. The close-up shows how friction at that contact changes the ball's motion, then connects that effect to Robonauts 118's powered top roller.\n\nThis is an illustrative contact simulation using the 2022 Rapid React field geometry, not a reconstruction of a measured Robonauts shot. Ball/contact properties are illustrative; the best spin depends on the approach and where the ball hits. The robot close-up is a shooter cutaway, with unrelated components hidden for visibility.\n\nRobonauts' original CAD, code and explanation of their top-roller change:\nhttps://www.chiefdelphi.com/t/robonauts-118-2022-cad-code-and-build-blog-release/420872\n\nField asset source: AdvantageScope assets, BSD 3-Clause.\nMusic: Inspired by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ — edited and mixed.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\n#FRC #Robotics #Engineering",
+  "published": "2026-12-09T18:00:33+00:00",
+  "updated": "2026-12-09T19:30:57+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/ijEugXvXNNw",
+  "thumbnail_url": "https://i2.ytimg.com/vi/ijEugXvXNNw/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-10T07:11:53+00:00",
+  "archived_at": "2026-12-10T07:11:53+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}
