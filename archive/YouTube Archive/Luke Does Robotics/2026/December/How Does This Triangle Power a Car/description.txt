@@ -1,0 +1,14 @@
+How Does This Triangle Power a Car?
+https://www.youtube.com/shorts/rjdr3LQn8WA
+Published: 2026-12-10T23:00:04+00:00
+
+How does this triangle power a car? Follow one pocket as it takes in air and fuel, compresses the mixture, burns it, and sends the exhaust out. That moving rotor turns the output shaft.
+
+What should I explain next?
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Illustrative rotary-engine cutaway; motion is slowed for the explanation.
+Music: “Envision” Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ — edited and mixed.
+Engine sound texture: Walter_Odington / Freesound (CC0), processed; additional sound design.
+
+#Engineering #RotaryEngine #HowItWorks #Mechanisms

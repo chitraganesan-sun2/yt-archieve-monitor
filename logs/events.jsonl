@@ -31,3 +31,7 @@
 {"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "ijEugXvXNNw", "subject": "Metadata saved (no download authorization): Why Did This Robot’s Shot Bounce Back Out?", "notified": {}}
 {"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "gN3HZyn_hkU", "subject": "Metadata saved (no download authorization): Why Does Pushing Down Lift This Goal?", "notified": {}}
 {"time": "2026-12-10T07:11:53+00:00", "event": "metadata_only", "video_id": "H9IWReVMjnc", "subject": "Metadata saved (no download authorization): Why This Robot’s Shaft Bends", "notified": {}}
+{"time": "2026-12-11T00:02:46+00:00", "event": "new_video", "video_id": "CaEb1O5xEmY", "subject": "New video: You Need to Get Into Robotics", "notified": {}}
+{"time": "2026-12-11T00:02:46+00:00", "event": "new_video", "video_id": "rjdr3LQn8WA", "subject": "New video: How Does This Triangle Power a Car?", "notified": {}}
+{"time": "2026-12-11T00:02:46+00:00", "event": "metadata_only", "video_id": "CaEb1O5xEmY", "subject": "Metadata saved (no download authorization): You Need to Get Into Robotics", "notified": {}}
+{"time": "2026-12-11T00:02:46+00:00", "event": "metadata_only", "video_id": "rjdr3LQn8WA", "subject": "Metadata saved (no download authorization): How Does This Triangle Power a Car?", "notified": {}}
