@@ -1,0 +1,10 @@
+Congratulations, You Built a Double-Reverse Four-Bar
+https://www.youtube.com/shorts/T9PriBfIQs8
+Published: 2026-12-12T02:00:28+00:00
+
+Your robot can't reach the goal. A longer arm reaches higher, but tips the cube off. Add a parallel bar to keep the tray level—then reverse a second stage to lift higher with a straight payload path in this matched-link design.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Original animated mechanism explanation using VEX-style parts.
+#VEXRobotics #Robotics #Engineering #DR4B

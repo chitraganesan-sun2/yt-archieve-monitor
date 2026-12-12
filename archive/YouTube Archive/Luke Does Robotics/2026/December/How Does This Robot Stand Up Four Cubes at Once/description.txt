@@ -1,0 +1,11 @@
+How Does This Robot Stand Up Four Cubes at Once?
+https://www.youtube.com/shorts/yoP6UcksIzk
+Published: 2026-12-11T23:00:38+00:00
+
+How did this robot stack four cubes without lifting them one by one? The intake pushes the cubes together up a tray. The tray tilts upright, the rollers lower the row onto the floor, then open so the robot can back away.
+
+Original animated Tower Takeover-style mechanism demonstration.
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Music: “Floating Cities” by Kevin MacLeod (incompetech.com), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ — edited and mixed.
+#VEXRobotics #Robotics #Engineering #TowerTakeover

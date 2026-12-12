@@ -1,0 +1,21 @@
+{
+  "video_id": "EZiTCvVUhbU",
+  "title": "How Does This Robot Drive Sideways Without Steering?",
+  "description": "Four fixed omni wheels sit at 45 degrees. Their rollers allow motion along the axles, while the driven wheel directions combine to move the robot sideways, diagonally, or turn it in place. That’s an X-drive.\n\nFull videos: https://www.youtube.com/@lukedoesrobotics\n\nOriginal illustrative animation using VEX-style component CAD.\n#VEXRobotics #Robotics #Engineering #XDrive",
+  "published": "2026-12-12T16:00:07+00:00",
+  "updated": "2026-12-12T17:59:44+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/EZiTCvVUhbU",
+  "thumbnail_url": "https://i2.ytimg.com/vi/EZiTCvVUhbU/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-12T23:15:06+00:00",
+  "archived_at": "2026-12-12T23:15:06+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

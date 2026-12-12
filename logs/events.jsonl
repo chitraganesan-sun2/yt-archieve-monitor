@@ -35,3 +35,11 @@
 {"time": "2026-12-11T00:02:46+00:00", "event": "new_video", "video_id": "rjdr3LQn8WA", "subject": "New video: How Does This Triangle Power a Car?", "notified": {}}
 {"time": "2026-12-11T00:02:46+00:00", "event": "metadata_only", "video_id": "CaEb1O5xEmY", "subject": "Metadata saved (no download authorization): You Need to Get Into Robotics", "notified": {}}
 {"time": "2026-12-11T00:02:46+00:00", "event": "metadata_only", "video_id": "rjdr3LQn8WA", "subject": "Metadata saved (no download authorization): How Does This Triangle Power a Car?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "new_video", "video_id": "sRurpwskMgM", "subject": "New video: Why Does a V8 Sound Like This?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "new_video", "video_id": "yoP6UcksIzk", "subject": "New video: How Does This Robot Stand Up Four Cubes at Once?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "new_video", "video_id": "T9PriBfIQs8", "subject": "New video: Congratulations, You Built a Double-Reverse Four-Bar", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "new_video", "video_id": "EZiTCvVUhbU", "subject": "New video: How Does This Robot Drive Sideways Without Steering?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "sRurpwskMgM", "subject": "Metadata saved (no download authorization): Why Does a V8 Sound Like This?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "yoP6UcksIzk", "subject": "Metadata saved (no download authorization): How Does This Robot Stand Up Four Cubes at Once?", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "T9PriBfIQs8", "subject": "Metadata saved (no download authorization): Congratulations, You Built a Double-Reverse Four-Bar", "notified": {}}
+{"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "EZiTCvVUhbU", "subject": "Metadata saved (no download authorization): How Does This Robot Drive Sideways Without Steering?", "notified": {}}
