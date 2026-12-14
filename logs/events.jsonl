@@ -43,3 +43,7 @@
 {"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "yoP6UcksIzk", "subject": "Metadata saved (no download authorization): How Does This Robot Stand Up Four Cubes at Once?", "notified": {}}
 {"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "T9PriBfIQs8", "subject": "Metadata saved (no download authorization): Congratulations, You Built a Double-Reverse Four-Bar", "notified": {}}
 {"time": "2026-12-12T23:15:06+00:00", "event": "metadata_only", "video_id": "EZiTCvVUhbU", "subject": "Metadata saved (no download authorization): How Does This Robot Drive Sideways Without Steering?", "notified": {}}
+{"time": "2026-12-14T01:35:33+00:00", "event": "new_video", "video_id": "nRBNRKpku3I", "subject": "New video: You Built a Robot. Now It Has to Climb This.", "notified": {}}
+{"time": "2026-12-14T01:35:33+00:00", "event": "new_video", "video_id": "bsJTDtTmWJ4", "subject": "New video: How Does This FRC Robot Flip a Cone Without Dropping It?", "notified": {}}
+{"time": "2026-12-14T01:35:33+00:00", "event": "metadata_only", "video_id": "nRBNRKpku3I", "subject": "Metadata saved (no download authorization): You Built a Robot. Now It Has to Climb This.", "notified": {}}
+{"time": "2026-12-14T01:35:33+00:00", "event": "metadata_only", "video_id": "bsJTDtTmWJ4", "subject": "Metadata saved (no download authorization): How Does This FRC Robot Flip a Cone Without Dropping It?", "notified": {}}

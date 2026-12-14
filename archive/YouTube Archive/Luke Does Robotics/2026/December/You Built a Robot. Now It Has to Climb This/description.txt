@@ -1,0 +1,12 @@
+You Built a Robot. Now It Has to Climb This.
+https://www.youtube.com/shorts/nRBNRKpku3I
+Published: 2026-12-13T18:03:26+00:00
+
+You built a robot, and it has to climb onto this platform. Lifting it gets the bumper out of the way—but now its drive tires are in the air. A powered wheel on the rear lift keeps pushing from the lower floor until the regular tires can land on top.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+Robot design: FRC Team 226 Hammerheads, Waverider (2019). CAD by Gurish Sharma: https://grabcad.com/library/frc-226-full-robot-assembly-2019-1
+Original animated mechanism explanation; field geometry based on the 2019 FRC field.
+
+#FRC #Robotics #Engineering #RobotClimber

@@ -1,0 +1,12 @@
+How Does This FRC Robot Flip a Cone Without Dropping It?
+https://www.youtube.com/shorts/bsJTDtTmWJ4
+Published: 2026-12-14T01:00:35+00:00
+
+Watch the wide rim. The little roller pinches it against the drum, then swings around it. The scoring arm grabs the cone before the intake lets go.
+
+Which FRC mechanism should I explain next?
+
+Robot design and CAD by FRC Team 5940 BREAD, Pain d’Épi (2023). Animated by RoboLytics.
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#FRC #FIRSTRobotics #Robotics #Engineering
