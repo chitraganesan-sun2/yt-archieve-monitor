@@ -1,0 +1,10 @@
+How Does This Robot Turn Without Moving One Wheel?
+https://www.youtube.com/shorts/Nd2XXOk6Ibk
+Published: 2026-12-15T01:00:17+00:00
+
+A swerve drive can pivot around one wheel to stay lined up with a cone. Watch how far the opposite wheel travels during the same turn.
+
+Animated example using FRC 5940 BREAD robot CAD and the FIRST CHARGED UP field. The motion illustrates the concept independently of the team’s control software.
+#FRC #Robotics #Engineering
+
+Full videos: https://www.youtube.com/@lukedoesrobotics

@@ -47,3 +47,7 @@
 {"time": "2026-12-14T01:35:33+00:00", "event": "new_video", "video_id": "bsJTDtTmWJ4", "subject": "New video: How Does This FRC Robot Flip a Cone Without Dropping It?", "notified": {}}
 {"time": "2026-12-14T01:35:33+00:00", "event": "metadata_only", "video_id": "nRBNRKpku3I", "subject": "Metadata saved (no download authorization): You Built a Robot. Now It Has to Climb This.", "notified": {}}
 {"time": "2026-12-14T01:35:33+00:00", "event": "metadata_only", "video_id": "bsJTDtTmWJ4", "subject": "Metadata saved (no download authorization): How Does This FRC Robot Flip a Cone Without Dropping It?", "notified": {}}
+{"time": "2026-12-15T12:52:42+00:00", "event": "new_video", "video_id": "tjGEGw9Ty14", "subject": "New video: You Can Download a World Champion’s Robot CAD for Free", "notified": {}}
+{"time": "2026-12-15T12:52:42+00:00", "event": "new_video", "video_id": "Nd2XXOk6Ibk", "subject": "New video: How Does This Robot Turn Without Moving One Wheel?", "notified": {}}
+{"time": "2026-12-15T12:52:42+00:00", "event": "metadata_only", "video_id": "tjGEGw9Ty14", "subject": "Metadata saved (no download authorization): You Can Download a World Champion’s Robot CAD for Free", "notified": {}}
+{"time": "2026-12-15T12:52:42+00:00", "event": "metadata_only", "video_id": "Nd2XXOk6Ibk", "subject": "Metadata saved (no download authorization): How Does This Robot Turn Without Moving One Wheel?", "notified": {}}
