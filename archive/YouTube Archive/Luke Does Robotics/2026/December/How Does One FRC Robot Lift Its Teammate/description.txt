@@ -1,0 +1,12 @@
+How Does One FRC Robot Lift Its Teammate?
+https://www.youtube.com/shorts/tSHKBOor7tw
+Published: 2026-12-16T18:00:06+00:00
+
+How do you lift another robot without leaving yours on the ground? Watch the ramp and the hook as the same shaft pulls on both.
+
+CAD demo inspired by Team 1678 Citrus Circuits’ Lemon Zest. Built with Team 971 Spartan Robotics’ Curiosity CAD. Field reference by FIRST and SOLIDWORKS.
+
+Music “Beauty Flow” by Kevin MacLeod (incompetech.com). Chain sound by mrshoes (https://freesound.org/people/mrshoes/sounds/722621/). Both excerpted and mixed under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
+#FRC #Robotics #FIRSTRobotics
