@@ -1,0 +1,21 @@
+{
+  "video_id": "-waQJ5jbJ-E",
+  "title": "Why Does This Robot Keep Driving Past Level?",
+  "description": "The platform can still be moving when the wheels stop. Watch how slowing down and waiting between corrections changes the landing.\n\nAnimated example using FRC 5940 BREAD robot CAD and the FIRST CHARGED UP field. The motion illustrates the concept independently of the team’s control software.\n#FRC #Robotics #Engineering\n\nFull videos: https://www.youtube.com/@lukedoesrobotics",
+  "published": "2026-12-16T01:00:21+00:00",
+  "updated": "2026-12-16T01:00:25+00:00",
+  "youtube_url": "https://www.youtube.com/shorts/-waQJ5jbJ-E",
+  "thumbnail_url": "https://i2.ytimg.com/vi/-waQJ5jbJ-E/hqdefault.jpg",
+  "channel": {
+    "name": "Luke Does Robotics",
+    "url": "https://www.youtube.com/@lukedoesrobotics/videos",
+    "id": "UC6fV8liRSA8cYi6DcJK4d8A",
+    "author": "Luke does robotics"
+  },
+  "availability_at_archive": "available",
+  "first_detected": "2026-12-16T06:10:56+00:00",
+  "archived_at": "2026-12-16T06:10:56+00:00",
+  "video_file": null,
+  "authorization": null,
+  "archiver": "yt-archive-monitor 1.0.0"
+}

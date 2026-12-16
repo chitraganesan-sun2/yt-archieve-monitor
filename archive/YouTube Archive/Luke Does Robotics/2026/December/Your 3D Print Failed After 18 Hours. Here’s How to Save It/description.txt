@@ -1,0 +1,7 @@
+Your 3D Print Failed After 18 Hours. Here’s How to Save It
+https://www.youtube.com/shorts/cOkUFe8NcE8
+Published: 2026-12-15T18:00:35+00:00
+
+Measure the last good layer, cut the model at that height in Bambu Studio, and print just the missing piece. This vase uses 134 mm. Use your own measurement and save this trick for decorative prints.
+
+Full videos: https://www.youtube.com/@lukedoesrobotics

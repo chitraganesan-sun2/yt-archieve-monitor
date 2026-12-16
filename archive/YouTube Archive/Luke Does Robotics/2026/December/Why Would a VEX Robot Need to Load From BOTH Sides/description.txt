@@ -1,0 +1,18 @@
+Why Would a VEX Robot Need to Load From BOTH Sides?
+https://www.youtube.com/watch?v=dzdT5pdkYv0
+Published: 2026-12-15T23:30:09+00:00
+
+I was ready to write off two-sided match loading. Then I zoomed in on the little piston on 8889A's claw. Charles, I take it back.
+
+I'm rating your VEX builds from Discord, including a first attempt at PID, a one-pound claw, and a robot that can pull a toggle without pneumatics. Would you run 8889A's setup on your own robot?
+
+0:00 4001F and midseason rebuilds
+1:40 Why load from both sides?
+2:23 First attempt at PID
+4:27 Charles's 8889A CAD
+6:25 The part I almost missed
+7:31 A one-pound claw
+8:57 Pulling a toggle without pneumatics
+10:13 A ratcheted cascade
+
+Full videos: https://www.youtube.com/@lukedoesrobotics

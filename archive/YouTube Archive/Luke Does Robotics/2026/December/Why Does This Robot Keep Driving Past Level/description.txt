@@ -1,0 +1,10 @@
+Why Does This Robot Keep Driving Past Level?
+https://www.youtube.com/shorts/-waQJ5jbJ-E
+Published: 2026-12-16T01:00:21+00:00
+
+The platform can still be moving when the wheels stop. Watch how slowing down and waiting between corrections changes the landing.
+
+Animated example using FRC 5940 BREAD robot CAD and the FIRST CHARGED UP field. The motion illustrates the concept independently of the team’s control software.
+#FRC #Robotics #Engineering
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
