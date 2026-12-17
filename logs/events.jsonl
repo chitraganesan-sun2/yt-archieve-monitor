@@ -61,3 +61,5 @@
 {"time": "2026-12-16T23:25:29+00:00", "event": "new_video", "video_id": "y9Jz5-HeXRs", "subject": "New video: Someone Gave This VEX Robot an F. I Gave It an S.", "notified": {}}
 {"time": "2026-12-16T23:25:30+00:00", "event": "metadata_only", "video_id": "tSHKBOor7tw", "subject": "Metadata saved (no download authorization): How Does One FRC Robot Lift Its Teammate?", "notified": {}}
 {"time": "2026-12-16T23:25:30+00:00", "event": "metadata_only", "video_id": "y9Jz5-HeXRs", "subject": "Metadata saved (no download authorization): Someone Gave This VEX Robot an F. I Gave It an S.", "notified": {}}
+{"time": "2026-12-17T03:22:00+00:00", "event": "new_video", "video_id": "J6ADFts3kvU", "subject": "New video: How Does This Robot Turn a Pipe 90°?", "notified": {}}
+{"time": "2026-12-17T03:22:00+00:00", "event": "metadata_only", "video_id": "J6ADFts3kvU", "subject": "Metadata saved (no download authorization): How Does This Robot Turn a Pipe 90°?", "notified": {}}
