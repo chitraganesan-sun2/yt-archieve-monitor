@@ -1,0 +1,23 @@
+I Counted SIX Sets of Chain on This VEX Robot
+https://www.youtube.com/watch?v=Lm-YFl78SIk
+Published: 2026-12-20T22:00:01+00:00
+
+I thought I’d counted all the chains on 3004A’s X-drive. Then I saw the next angle.
+
+I’m rating your VEX builds and getting into a few things I’d change, including how to hit two toggles with one set of rollers and why a ratchet claw keeps dropping the cup.
+
+00:00 Aiden’s rebuild
+01:26 Does this robot need four toggles?
+02:05 The Banshee match loader
+02:36 A closer look at 12233B
+03:12 The cracked part and two quick ratings
+04:14 Counting the chains on 3004A’s X-drive
+05:30 The toggle mechanism
+05:50 Lift string and custom plates
+06:22 Will the aligner work?
+06:44 A first robot with some serious wobble
+07:23 The 3D-printed ratchet claw
+07:57 Why the cup slips
+09:02 How far should the claw open?
+
+Full videos: https://www.youtube.com/@lukedoesrobotics
