@@ -1,0 +1,10 @@
+Why Does the Elevator Drop as the Arm Reaches Forward?
+https://www.youtube.com/shorts/B7OYLi96Q0U
+Published: 2026-12-21T01:00:08+00:00
+
+Watch the tip of the gripper. Two motions cancel out so it can reach straight under the bar.
+
+3D simulation using FRC Team 604 Quixilver CAD.
+Full videos: https://www.youtube.com/@lukedoesrobotics
+
+#FRC #Robotics #Engineering
